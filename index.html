@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gungnir · Personal Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 水体背景 -->
+  <div class="bg" aria-hidden="true">
+    <div class="water-line wl-1"></div>
+    <div class="water-line wl-2"></div>
+    <div class="bubbles">
+      <span class="bubble"></span>
+      <span class="bubble"></span>
+      <span class="bubble"></span>
+      <span class="bubble"></span>
+      <span class="bubble"></span>
+    </div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- 进度 -->
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- 光标 -->
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- 导航 -->
+  <nav class="nav" id="nav">
+    <a href="#top" class="logo"><span class="logo-mark"></span>GUNGNIR</a>
+    <ul class="nav-links">
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#skills">SKILLS</a></li>
+      <li><a href="#work">WORK</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <!-- 首屏 -->
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <p class="eyebrow"><span class="pulse"></span>LEARNING IN PUBLIC · BUILDING MY OWN PATH</p>
+
+      <h1 class="hero-title">
+        <span class="thin">Computer Science Student / Builder in Progress</span>
+        <span class="name-wrap">GUNGNIR</span><span class="accent">.</span>
+      </h1>
+
+      <p class="hero-role">计算机科学 <span class="sep">/</span> 项目实践 <span class="sep">/</span> 持续学习</p>
+
+      <p class="hero-desc">
+        我是一名计算机专业大三学生。喜欢把好奇心变成可以运行的东西，也在软件开发、机器人仿真与数学建模之间不断探索。
+      </p>
+
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">查看作品 →</a>
+        <a href="#contact" class="btn btn-ghost">联系我</a>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <i></i>
+      SCROLL
+    </div>
+  </header>
+
+  <!-- 关于 -->
+  <section class="section" id="about">
+    <div class="section-head reveal">
+      <span class="idx">01</span>
+      <h2>关于</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p class="lead">不急着成为某种标准答案，先把感兴趣的事情一件件做出来。</p>
+        <p>
+          目前就读于计算机相关专业。过去的学习与实践涉及数学建模、论文写作、Python 信息采集，以及机器人仿真探索。
+          我更在意从问题出发，理解工具背后的原理，再一点点把想法落地。
+        </p>
+        <p>
+          这个网站会持续记录我的项目、学习过程与阶段性思考。它不是一份已经定型的履历，而是一份仍在更新的个人档案。
+        </p>
+      </div>
+
+      <div class="stats reveal delay-1">
+        <div class="stat"><strong>CS</strong><span>STUDY FIELD</span></div>
+        <div class="stat"><strong>03</strong><span>PROJECT DIRECTIONS</span></div>
+        <div class="stat"><strong>∞</strong><span>THINGS TO LEARN</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 技能 -->
+  <section class="section" id="skills">
+    <div class="section-head reveal">
+      <span class="idx">02</span>
+      <h2>技能</h2>
+    </div>
+
+    <div class="skill-groups">
+      <div class="skill-group reveal">
+        <h3>PROGRAMMING &amp; TOOLS</h3>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">HTML / CSS · 学习中</span>
+          <span class="tag">Git / GitHub</span>
+          <span class="tag">LaTeX</span>
+          <span class="tag">VS Code</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal delay-1">
+        <h3>FIELDS OF EXPLORATION</h3>
+        <div class="tags">
+          <span class="tag">RSS / RSSHub</span>
+          <span class="tag">机器人仿真</span>
+          <span class="tag">数学建模</span>
+          <span class="tag">信息采集</span>
+          <span class="tag">科学写作</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal delay-2">
+        <h3>INTERESTS</h3>
+        <div class="tags">
+          <span class="tag">游戏与视觉设计</span>
+          <span class="tag">赛车游戏</span>
+          <span class="tag">开源项目</span>
+          <span class="tag">持续创造</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section class="section" id="work">
+    <div class="section-head reveal">
+      <span class="idx">03</span>
+      <h2>精选作品</h2>
+    </div>
+
+    <div class="work-grid">
+      <article class="card reveal">
+        <span class="card-num">01 / SYSTEM</span>
+        <span class="card-arrow">↗</span>
+        <h3>Personal RSS Digest</h3>
+        <p>正在构建的个人信息聚合助手：监控订阅源，借助 RSSHub 扩展信息来源，并计划整理为每日邮件简报。</p>
+        <div class="card-tags">
+          <span>Python</span><span>RSS / RSSHub</span><span>Automation</span>
+        </div>
+      </article>
+
+      <article class="card reveal delay-1">
+        <span class="card-num">02 / ROBOTICS</span>
+        <span class="card-arrow">↗</span>
+        <h3>Humanoid Robot Simulation</h3>
+        <p>围绕众擎 PM01 人形机器人开展动作仿真探索，关注直线出拳动作、冲击表现与自身稳定性之间的关系。</p>
+        <div class="card-tags">
+          <span>PM01</span><span>Robotics</span><span>Simulation Study</span>
+        </div>
+      </article>
+
+      <article class="card reveal delay-2">
+        <span class="card-num">03 / MODELING</span>
+        <span class="card-arrow">↗</span>
+        <h3>Mathematical Modeling</h3>
+        <p>参与药材干燥过程相关的数学建模与论文写作，尝试将扩散过程、模型检验与敏感性分析组织成完整研究叙事。</p>
+        <div class="card-tags">
+          <span>Modeling</span><span>LaTeX</span><span>Scientific Writing</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section contact" id="contact">
+    <div class="reveal">
+      <span class="idx">04</span>
+      <h2 class="contact-title">LET’S<br><span class="accent">CONNECT.</span></h2>
+      <p class="contact-sub">
+        如果你也对计算机、机器人、信息工具或有趣的个人项目感兴趣，欢迎通过 GitHub 与我交流。
+      </p>
+      <a href="https://github.com/Gungnir-01" target="_blank" rel="noopener noreferrer" class="btn btn-primary">VISIT MY GITHUB ↗</a>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <span>© 2026 GUNGNIR · PERSONAL ARCHIVE</span>
+    <div class="socials">
+      <a href="https://github.com/Gungnir-01" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+    </div>
+  </footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
