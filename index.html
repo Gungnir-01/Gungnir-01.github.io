@@ -46,23 +46,51 @@
   <!-- 首屏 -->
   <header class="hero" id="top">
     <div class="hero-inner">
-      <p class="eyebrow"><span class="pulse"></span>LEARNING IN PUBLIC · BUILDING MY OWN PATH</p>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span>LEARNING IN PUBLIC · BUILDING MY OWN PATH</p>
 
-      <h1 class="hero-title">
-        <span class="thin">Computer Science Student / Builder in Progress</span>
-        <span class="name-wrap">GUNGNIR</span><span class="accent">.</span>
-      </h1>
+        <h1 class="hero-title">
+          <span class="thin">Computer Science Student / Builder in Progress</span>
+          <span class="name-wrap">GUNGNIR</span><span class="accent">.</span>
+        </h1>
 
-      <p class="hero-role">计算机科学 <span class="sep">/</span> 项目实践 <span class="sep">/</span> 持续学习</p>
+        <p class="hero-role">计算机科学 <span class="sep">/</span> 项目实践 <span class="sep">/</span> 持续学习</p>
 
-      <p class="hero-desc">
-        我是一名计算机专业大三学生。喜欢把好奇心变成可以运行的东西，也在软件开发、机器人仿真与数学建模之间不断探索。
-      </p>
+        <p class="hero-desc">
+          我是一名计算机专业大三学生。喜欢把好奇心变成可以运行的东西，也在软件开发、机器人仿真与数学建模之间不断探索。
+        </p>
 
-      <div class="hero-actions">
-        <a href="#work" class="btn btn-primary">查看作品 →</a>
-        <a href="#contact" class="btn btn-ghost">联系我</a>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">查看作品 →</a>
+          <a href="#contact" class="btn btn-ghost">联系我</a>
+        </div>
       </div>
+
+      <!-- 交互式点云头像 -->
+      <aside class="avatar-module" aria-label="Gungnir 的交互式点云头像">
+        <div class="avatar-bar">
+          <span class="avatar-tag"><i aria-hidden="true"></i>PERSONA / AVATAR</span>
+          <span class="avatar-status"><i aria-hidden="true"></i><span class="avatar-status-long">POINT CLOUD ·</span><b data-avatar-count>7,314</b> PTS</span>
+        </div>
+
+        <div class="avatar-stage">
+          <span class="avatar-orbit" aria-hidden="true"></span>
+          <canvas id="avatar-cloud" class="avatar-cloud" tabindex="0" role="img"
+            aria-label="Gungnir 的交互式三维点云头像：移动鼠标扰动光点，拖拽旋转，滚轮缩放，双击复位。"
+            aria-describedby="avatar-help"></canvas>
+          <noscript>
+            <img class="avatar-fallback" src="assets/avatar.jpg" width="1024" height="1024" alt="Gungnir 的头像：戴酒红色贝雷帽、浅色头发的 Q 版角色。" />
+          </noscript>
+        </div>
+
+        <div class="avatar-foot">
+          <p class="avatar-help" id="avatar-help">
+            <span class="avatar-help-set avatar-help-pointer"><span>移动鼠标扰动光点</span><span>拖拽旋转</span><span>滚轮缩放</span><span>双击复位</span></span>
+            <span class="avatar-help-set avatar-help-touch"><span>拖动旋转视角</span><span>点按「复位」还原</span></span>
+          </p>
+          <button type="button" class="avatar-reset" title="复位视角（聚焦画布后也可按 R）"><span aria-hidden="true">↺</span> 复位</button>
+        </div>
+      </aside>
     </div>
 
     <div class="scroll-hint" aria-hidden="true">
@@ -200,6 +228,8 @@
     </div>
   </footer>
 
+<script src="js/avatar-cloud-data.js" defer></script>
+<script src="js/avatar-cloud.js" defer></script>
 <script src="js/main.js" defer></script>
 </body>
 </html>

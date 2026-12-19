@@ -57,7 +57,7 @@
     })();
 
     /* hover 放大时，高亮圆半径同步放大 */
-    document.querySelectorAll('a, button, .card, .tag').forEach(el => {
+    document.querySelectorAll('a, button, .card, .tag, .avatar-cloud').forEach(el => {
       el.addEventListener('mouseenter', () => {
         ring.classList.add('is-hover');
         targetRadius = 34;
